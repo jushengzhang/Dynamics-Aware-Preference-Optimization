@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Dynamics-Aware Preference Optimization for Vision-Language Models"
+message: "If you use this repository, please cite the corresponding CVPR 2026 paper and repository."
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Jusheng
+repository-code: "https://github.com/<your-org-or-username>/Dynamics-Aware-Preference-Optimization-for-Vision-Language-Models"
+abstract: "Official implementation of Dynamics-Aware Preference Optimization for Vision-Language Models (CVPR 2026), including Smooth SFT and Cooling-Weighted DPO (CW-DPO)."
+keywords:
+  - vision-language models
+  - preference optimization
+  - DPO
+  - alignment
+  - multimodal learning
+license: "NOASSERTION"
+preferred-citation:
+  type: conference-paper
+  title: "Dynamics-Aware Preference Optimization for Vision-Language Models"
+  authors:
+    - family-names: Zhang
+      given-names: Jusheng
+  year: 2026
+  conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
